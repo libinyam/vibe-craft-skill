@@ -38,6 +38,7 @@ AI 生成的界面往往"能用但没质感"：按钮是一块平色、菜单一
 | # | 技巧 | 什么时候读 |
 |---|---|---|
 | 002 | [级联菜单：安全三角区 + 三个延时](reference/interaction/002-cascading-menu-safe-triangle.md) | 写 / 改下拉菜单、多级菜单、右键菜单、导航 mega menu |
+| 026 | [让浮层学会避让](reference/interaction/026-overlay-avoidance.md) | 写 / 改菜单、下拉、Tooltip、弹窗、Toast，或处理浮层被视窗裁切、挡住固定栏时 |
 
 ### 质感效果 Texture & Effects
 | # | 技巧 | 什么时候读 |

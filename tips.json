@@ -42,6 +42,15 @@
       "post_url": "https://x.com/Kubai087/status/2115469767650021796",
       "date": "2026-10-28",
       "file": "reference/shape/004-concentric-radius-superellipse.md"
+    },
+    {
+      "id": "026",
+      "title_zh": "让浮层学会避让",
+      "title_en": "How overlay components handle limited space",
+      "category": "interaction",
+      "post_url": "https://x.com/Kubai087/status/2127034023092605166",
+      "date": "2026-11-29",
+      "file": "reference/interaction/026-overlay-avoidance.md"
     }
   ]
 }
