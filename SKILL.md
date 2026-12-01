@@ -38,6 +38,7 @@ AI 生成的界面往往"能用但没质感"：按钮是一块平色、菜单一
 | # | 技巧 | 什么时候读 |
 |---|---|---|
 | 002 | [级联菜单：安全三角区 + 三个延时](reference/interaction/002-cascading-menu-safe-triangle.md) | 写 / 改下拉菜单、多级菜单、右键菜单、导航 mega menu |
+| 027 | [让元素的入场更精致](reference/interaction/027-elastic-entrances.md) | 写 / 改菜单、弹窗、预览窗、工具栏、Tooltip、手风琴、列表、Toast 的入场，或处理抽屉、页面切换的出现方式时 |
 
 ### 质感效果 Texture & Effects
 | # | 技巧 | 什么时候读 |
