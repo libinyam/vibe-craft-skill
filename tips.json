@@ -42,6 +42,15 @@
       "post_url": "https://x.com/Kubai087/status/2115469767650021796",
       "date": "2026-10-28",
       "file": "reference/shape/004-concentric-radius-superellipse.md"
+    },
+    {
+      "id": "027",
+      "title_zh": "让元素的入场更精致",
+      "title_en": "Making UI entrances feel more refined",
+      "category": "interaction",
+      "post_url": "https://x.com/Kubai087/status/2127553264422129781",
+      "date": "2026-11-30",
+      "file": "reference/interaction/027-elastic-entrances.md"
     }
   ]
 }
