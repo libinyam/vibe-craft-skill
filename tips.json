@@ -42,6 +42,15 @@
       "post_url": "https://x.com/Kubai087/status/2115469767650021796",
       "date": "2026-10-28",
       "file": "reference/shape/004-concentric-radius-superellipse.md"
+    },
+    {
+      "id": "028",
+      "title_zh": "消除界面里的布局偏移",
+      "title_en": "Removing layout shift from the interface",
+      "category": "interaction",
+      "post_url": "https://x.com/Kubai087/status/2128290620401697210",
+      "date": "2026-12-02",
+      "file": "reference/interaction/028-layout-shift.md"
     }
   ]
 }
