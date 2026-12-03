@@ -38,6 +38,7 @@ AI 生成的界面往往"能用但没质感"：按钮是一块平色、菜单一
 | # | 技巧 | 什么时候读 |
 |---|---|---|
 | 002 | [级联菜单：安全三角区 + 三个延时](reference/interaction/002-cascading-menu-safe-triangle.md) | 写 / 改下拉菜单、多级菜单、右键菜单、导航 mega menu |
+| 028 | [消除界面里的布局偏移](reference/interaction/028-layout-shift.md) | 写 / 改图片与媒体占位、按钮加载态、表单校验提示、动态数字、标签或导航选中态，或排查页面加载、字体替换、滚动条与顶部横幅造成的布局跳动时 |
 
 ### 质感效果 Texture & Effects
 | # | 技巧 | 什么时候读 |
