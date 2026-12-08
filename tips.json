@@ -42,6 +42,15 @@
       "post_url": "https://x.com/Kubai087/status/2115469767650021796",
       "date": "2026-10-28",
       "file": "reference/shape/004-concentric-radius-superellipse.md"
+    },
+    {
+      "id": "029",
+      "title_zh": "内容空间不足时的 4 种处理技巧",
+      "title_en": "Four ways to handle content that runs out of room",
+      "category": "layout",
+      "post_url": "https://x.com/Kubai087/status/2130102559582933352",
+      "date": "2026-12-07",
+      "file": "reference/layout/029-text-overflow.md"
     }
   ]
 }
