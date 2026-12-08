@@ -17,7 +17,8 @@ vibe-craft-skill/
 │   ├── components/       # 组件
 │   ├── interaction/      # 交互
 │   ├── effects/          # 质感效果
-│   └── shape/            # 形状与圆角
+│   ├── shape/            # 形状与圆角
+│   └── layout/           # 布局
 ├── tips.json             # 机器可读索引
 ├── CONTRIBUTING.md
 └── LICENSE
@@ -58,6 +59,7 @@ cp -r vibe-craft-skill .claude/skills/vibe-craft
 | 002 | 级联菜单安全三角区 + 延时 | 交互 | [reference](reference/interaction/002-cascading-menu-safe-triangle.md) | [原帖](https://x.com/Kubai087/status/2114729985143677258) |
 | 003 | Dither 与 ASCII 参数化效果 | 质感效果 | [reference](reference/effects/003-dither-ascii-effect.md) | [原帖](https://x.com/Kubai087/status/2115091203465290087) |
 | 004 | 递进式圆角 + 连续曲率圆角（超椭圆） | 形状与圆角 | [reference](reference/shape/004-concentric-radius-superellipse.md) | [原帖](https://x.com/Kubai087/status/2115469767650021796) |
+| 029 | 内容空间不足时的 4 种处理技巧 | 布局 | [reference](reference/layout/029-text-overflow.md) | [原帖](https://x.com/Kubai087/status/2130102559582933352) |
 
 持续更新中，新技巧追加方式见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
