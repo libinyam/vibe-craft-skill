@@ -42,6 +42,15 @@
       "post_url": "https://x.com/Kubai087/status/2115469767650021796",
       "date": "2026-10-28",
       "file": "reference/shape/004-concentric-radius-superellipse.md"
+    },
+    {
+      "id": "030",
+      "title_zh": "AI 流式文字的 5 种出现效果",
+      "title_en": "Five ways to reveal streamed AI text",
+      "category": "interaction",
+      "post_url": "https://x.com/Kubai087/status/2132276886772269225",
+      "date": "2026-12-13",
+      "file": "reference/interaction/030-streaming-text.md"
     }
   ]
 }
