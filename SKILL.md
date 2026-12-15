@@ -38,6 +38,7 @@ AI 生成的界面往往"能用但没质感"：按钮是一块平色、菜单一
 | # | 技巧 | 什么时候读 |
 |---|---|---|
 | 002 | [级联菜单：安全三角区 + 三个延时](reference/interaction/002-cascading-menu-safe-triangle.md) | 写 / 改下拉菜单、多级菜单、右键菜单、导航 mega menu |
+| 031 | [AI Agent 的 5 种状态加载动画](reference/interaction/031-agent-loaders.md) | 写 / 改 Agent 回合里的状态加载：思考、调用工具、等待确认、完成与出错，或把多种转圈收成同一条随状态形变的曲线 |
 
 ### 质感效果 Texture & Effects
 | # | 技巧 | 什么时候读 |
