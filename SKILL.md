@@ -38,6 +38,7 @@ AI 生成的界面往往"能用但没质感"：按钮是一块平色、菜单一
 | # | 技巧 | 什么时候读 |
 |---|---|---|
 | 002 | [级联菜单：安全三角区 + 三个延时](reference/interaction/002-cascading-menu-safe-triangle.md) | 写 / 改下拉菜单、多级菜单、右键菜单、导航 mega menu |
+| 032 | [滚动条的 6 个设计细节](reference/interaction/032-scrollbars.md) | 写 / 改滚动条、菜单和侧栏里的局部滚动、宽表格的横向滚动，或在长对话的滚动条上标出搜索结果与每一轮 |
 
 ### 质感效果 Texture & Effects
 | # | 技巧 | 什么时候读 |
