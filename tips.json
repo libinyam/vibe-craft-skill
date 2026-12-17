@@ -42,6 +42,15 @@
       "post_url": "https://x.com/Kubai087/status/2115469767650021796",
       "date": "2026-10-28",
       "file": "reference/shape/004-concentric-radius-superellipse.md"
+    },
+    {
+      "id": "032",
+      "title_zh": "滚动条的 6 个设计细节",
+      "title_en": "Six design details for scrollbars",
+      "category": "interaction",
+      "post_url": "https://x.com/Kubai087/status/2133364050474016893",
+      "date": "2026-12-16",
+      "file": "reference/interaction/032-scrollbars.md"
     }
   ]
 }
