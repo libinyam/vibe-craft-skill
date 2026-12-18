@@ -42,6 +42,15 @@
       "post_url": "https://x.com/Kubai087/status/2115469767650021796",
       "date": "2026-10-28",
       "file": "reference/shape/004-concentric-radius-superellipse.md"
+    },
+    {
+      "id": "033",
+      "title_zh": "复杂内容的 4 个布局技巧",
+      "title_en": "Four layout techniques for complex content",
+      "category": "layout",
+      "post_url": "https://x.com/Kubai087/status/2133726438163374159",
+      "date": "2026-12-17",
+      "file": "reference/layout/033-crowded-layouts.md"
     }
   ]
 }
