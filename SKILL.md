@@ -43,6 +43,7 @@ AI 生成的界面往往"能用但没质感"：按钮是一块平色、菜单一
 | # | 技巧 | 什么时候读 |
 |---|---|---|
 | 003 | [Dither 与 ASCII 参数化效果](reference/effects/003-dither-ascii-effect.md) | 登录页 / 卡片 / Hero 图需要纹理感、复古像素感或科技感 |
+| 034 | [分层波形光效果](reference/effects/034-layered-wave-light.md) | 写 / 改 Bento 卡片、功能卡、定价卡、配置卡或 Agent 卡片的悬停光；要把内发光拆成多层、加外围点阵，或要在深浅模式里分别处理加光与染色时也读 |
 
 ### 形状与圆角 Shape
 | # | 技巧 | 什么时候读 |
