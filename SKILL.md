@@ -1,6 +1,6 @@
 ---
 name: vibe-craft
-description: Craft-level UI details that make a vibe-coded product feel designed rather than generated. Use when building or polishing UI components (buttons, menus, dropdowns, cascading/nested menus, cards, dialogs, forms, inputs, login/landing pages, hero images), when adding visual texture effects (dither, ASCII, grain), when fixing corner radii or nested-card alignment, or whenever the user asks to make an interface feel more refined, tactile, polished, "有质感", or less "AI-looking". Based on @Kubai087's series 《999 个小技巧，让你 Vibe 的产品更有质感》.
+description: Craft-level UI details that make a vibe-coded product feel designed rather than generated. Use when building or polishing UI components (buttons, menus, dropdowns, cascading/nested menus, cards, dialogs, forms, inputs, login/landing pages, hero images), when adding visual texture effects (dither, ASCII, grain), when fixing corner radii or nested-card alignment, when animating a changing number (balances, quantities, counts, stats, countdowns), or whenever the user asks to make an interface feel more refined, tactile, polished, "有质感", or less "AI-looking". Based on @Kubai087's series 《999 个小技巧，让你 Vibe 的产品更有质感》.
 ---
 
 # Vibe Craft · 让 Vibe 出来的产品更有质感
@@ -48,6 +48,11 @@ AI 生成的界面往往"能用但没质感"：按钮是一块平色、菜单一
 | # | 技巧 | 什么时候读 |
 |---|---|---|
 | 004 | [递进式圆角 + 连续曲率（超椭圆）](reference/shape/004-concentric-radius-superellipse.md) | 嵌套卡片、对话框、表单、任何"圆角套圆角"的布局 |
+
+### 动效 Motion
+| # | 技巧 | 什么时候读 |
+|---|---|---|
+| 035 | [数字变化的动效怎么选？](reference/motion/035-number-transitions.md) | 写 / 改余额、价格、数量、计数、统计或倒计时等会变化的数字；要在逐位滚动、计数、滑动、弹跳、模糊切换、翻页之间选型，或处理等宽数字、宽度过渡、打断、减弱动效与读屏时也读 |
 
 > 机器可读索引见 [`tips.json`](tips.json)。新技巧持续追加中（原作者每日更新）。
 
