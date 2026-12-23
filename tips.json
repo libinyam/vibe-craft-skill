@@ -42,6 +42,15 @@
       "post_url": "https://x.com/Kubai087/status/2115469767650021796",
       "date": "2026-10-28",
       "file": "reference/shape/004-concentric-radius-superellipse.md"
+    },
+    {
+      "id": "036",
+      "title_zh": "侧边栏该用哪种样式？",
+      "title_en": "Three sidebar styles and how they adapt to mobile",
+      "category": "layout",
+      "post_url": "https://x.com/Kubai087/status/2135538377545900439",
+      "date": "2026-12-22",
+      "file": "reference/layout/036-sidebar-styles.md"
     }
   ]
 }
