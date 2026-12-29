@@ -42,6 +42,15 @@
       "post_url": "https://x.com/Kubai087/status/2115469767650021796",
       "date": "2026-10-28",
       "file": "reference/shape/004-concentric-radius-superellipse.md"
+    },
+    {
+      "id": "037",
+      "title_zh": "分页、加载更多、无限滚动怎么选？",
+      "title_en": "Choosing between pagination, load more, and infinite scroll",
+      "category": "interaction",
+      "post_url": "https://x.com/Kubai087/status/2137712704920096774",
+      "date": "2026-12-28",
+      "file": "reference/interaction/037-long-lists.md"
     }
   ]
 }
